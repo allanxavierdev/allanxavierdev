@@ -1,121 +1,50 @@
-# 👨‍💻 Allan Xavier
+# Allan Xavier
 
+**Desenvolvedor Full Stack · TypeScript · Python · PostgreSQL · IA aplicada**
 
+Sou formado em Ciência da Computação e construo sistemas do banco de dados à interface: APIs em Python e TypeScript, front em React e apps mobile em Flutter.
 
-Sou desenvolvedor full stack, formado em Ciência da Computação. Construo sistemas do banco de dados até a interface: APIs em Python e TypeScript, front em React e apps mobile em Flutter.
+Fundei a [Oryn Tecnologia](https://www.orynai.com.br/), onde desenvolvo software e automações com IA para pequenas e médias empresas, do levantamento de requisitos ao deploy.
 
-Fundei a **[Oryn Tecnologia](https://www.orynai.com.br/)**, onde desenvolvo software e automações com IA para pequenas e médias empresas, do levantamento de requisitos ao deploy. Também criei o **[AnatomIA](https://www.getanatomia.com/)**, um app de estudo para estudantes de medicina.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/allanxavierdev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:xavierfmx2017@gmail.com)
+[![Oryn](https://img.shields.io/badge/Oryn-641D3A?style=for-the-badge)](https://www.orynai.com.br/)
 
-Gosto de PostgreSQL bem modelado, isolamento de dados por cliente com Row Level Security e código coberto por testes.
+## Projetos
 
----
+### Produtos próprios
 
-## 🚀 O que estou construindo
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [TouroContado](https://tourocontado.com.br) | SaaS de finanças e reprodução para fazendas, com importação de planilhas e dados isolados por conta | Next.js, PostgreSQL, Vitest, Sentry |
+| [AnatomIA](https://www.getanatomia.com/) | App de flashcards de anatomia com repetição espaçada (SM-2) e recursos de IA | Flutter, Supabase, Claude API, Next.js |
+| CRM para gráficas *(em desenvolvimento)* | SaaS multi-tenant com qualificação de leads por LLM | Next.js, Drizzle ORM, PostgreSQL, Playwright |
 
-- **AnatomIA**: app em Flutter de flashcards de anatomia com repetição espaçada (SM-2), backend em Supabase/PostgreSQL, Edge Functions com IA (Claude API) e site com checkout em Next.js
-- **CRM para gráficas**: SaaS multi-tenant em Next.js 16, Drizzle ORM e PostgreSQL com RLS, com qualificação de leads por LLM e testes em Vitest e Playwright
-- **Atendimento no WhatsApp com controle por cargo**: sistema em Next.js e PostgreSQL integrado à WhatsApp Cloud API, com criptografia, log de acesso para a LGPD e deploy com Docker e Nginx
-- **CRM multi-tenant** em React 19, TanStack Query, Zustand e Supabase, com Kanban, dashboards e triagem de leads por IA
-- **Sistema de gestão escolar**: API REST em FastAPI e Django com PostgreSQL e JWT, em produção desde 2025
-- **[AI Knowledge Assistant](https://github.com/allanxavierdev/ai-knowledge-assistant)**: pipeline RAG em FastAPI para perguntas sobre documentos privados
+### Projetos para clientes
 
----
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| Atendimento no WhatsApp | Atendimento por setor, com permissões por cargo, criptografia e log de acesso para a LGPD | Next.js, PostgreSQL, WhatsApp Cloud API, Docker |
+| Controle de anexos | Extensão de Chrome em que o gestor aprova cada arquivo antes do envio | JavaScript, Manifest V3, Next.js |
+| Conector SAP HANA *(em desenvolvimento)* | Leva o contas a receber do SAP a um portal de cobrança | Node.js, SAP HANA |
+| CRM multi-tenant | Kanban, dashboards e triagem de leads por IA | React, TanStack Query, Supabase |
+| Gestão escolar | Alunos, turmas e presenças de uma escola de natação, desde 2025 | FastAPI, Django, Angular, PostgreSQL |
 
-## 🛠️ Experiência Técnica
+### Open source
 
-- APIs REST com **FastAPI**, **Django** e **Next.js**
-- Modelagem de dados com **PostgreSQL**: migrations, índices, funções e **Row Level Security** multi-tenant
-- Front-end com **React 19**, **TypeScript**, **TanStack Query**, **Zustand** e **Tailwind CSS**
-- Apps mobile com **Flutter** e **Riverpod**, com dados offline e sincronização
-- Backend serverless com **Supabase** (Auth, Edge Functions, Realtime)
-- Testes automatizados com **Vitest**, **Playwright** e **flutter test**
-- Containerização com **Docker**, **Nginx** e deploy na **Vercel**, **AWS** e VPS
-- Webhooks, pagamentos e integração com APIs externas
-- Monitoramento com **Sentry** e analytics com **PostHog**
+- **[AI Knowledge Assistant](https://github.com/allanxavierdev/ai-knowledge-assistant)**: pipeline RAG em FastAPI para perguntas sobre documentos privados.
 
----
+## Tecnologias
 
-## 🤖 Inteligência Artificial
+![Python, TypeScript, JavaScript, Dart, FastAPI, Django, Node.js, React, Next.js, Tailwind CSS, Angular, Flutter, PostgreSQL, Supabase, Docker, Nginx, Vercel, Git e Linux](https://skillicons.dev/icons?i=py,ts,js,dart,fastapi,django,nodejs,react,nextjs,tailwind,angular,flutter,postgres,supabase,docker,nginx,vercel,git,linux&perline=10)
 
-- Integração com APIs de **LLMs** (**Claude** e **OpenAI**) e **Vercel AI SDK**
-- Sistemas com **RAG** (Retrieval-Augmented Generation), embeddings e busca semântica
-- Agentes de atendimento no **WhatsApp** com **n8n**, **Evolution API** e passagem para atendimento humano
-- Controle de custo de IA com cotas por usuário no banco
+| Área | Ferramentas |
+|---|---|
+| **Dados** | Modelagem, migrations, índices, Row Level Security, Drizzle ORM |
+| **IA e automação** | Claude API, OpenAI API, Vercel AI SDK, RAG, embeddings, n8n, Evolution API |
+| **Qualidade** | Vitest, Playwright, flutter test, Sentry, PostHog |
+| **Segurança** | JWT, HMAC, criptografia de dados, controle de acesso, LGPD |
 
----
+## Contato
 
-## 🏗️ Arquitetura & Boas Práticas
-
-- Clean Code e organização modular
-- Separação em camadas e serviços
-- Padrões REST e documentação com OpenAPI
-- Multi-tenancy com isolamento de dados no banco
-- Segurança: JWT, HMAC, criptografia de dados e LGPD
-- Preparação de aplicações para produção
-
----
-
-## 📌 Objetivo
-
-Atuar como **Desenvolvedor Full Stack** ou **AI Engineer** em um time que leva produto a sério, entregando sistemas em produção de ponta a ponta.
-
----
-
-Aqui no GitHub compartilho projetos de backend, full stack e inteligência artificial.
-
----
-
-## 🌐 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/allanxavierdev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/allanxavierdev)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xavierfmx2017@gmail.com)
-
----
-
-### 🤖 Linguagens e Tecnologias
-
-<!-- Languages -->
-<img align="left" alt="Python" title="Python" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img align="left" alt="TypeScript" title="TypeScript" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-<img align="left" alt="JavaScript" title="JavaScript" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-<img align="left" alt="Dart" title="Dart" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg"/>
-
-<!-- Backend -->
-<img align="left" alt="FastAPI" title="FastAPI" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"/>
-<img align="left" alt="Django" title="Django" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-<img align="left" alt="Node.js" title="Node.js" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-
-<!-- Frontend & Mobile -->
-<img align="left" alt="React" title="React" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-<img align="left" alt="Next.js" title="Next.js" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"/>
-<img align="left" alt="Tailwind CSS" title="Tailwind CSS" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"/>
-<img align="left" alt="Angular" title="Angular" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg"/>
-<img align="left" alt="Flutter" title="Flutter" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"/>
-
-<!-- Databases -->
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-<img align="left" alt="Supabase" title="Supabase" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg"/>
-<img align="left" alt="MySQL" title="MySQL" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-<img align="left" alt="SQLite" title="SQLite" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"/>
-
-<!-- DevOps -->
-<img align="left" alt="Docker" title="Docker" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"/>
-<img align="left" alt="Nginx" title="Nginx" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"/>
-<img align="left" alt="Vercel" title="Vercel" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg"/>
-<img align="left" alt="AWS" title="AWS" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg"/>
-<img align="left" alt="Git" title="Git" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<img align="left" alt="Linux" title="Linux" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
-
-<!-- Testing -->
-<img align="left" alt="Vitest" title="Vitest" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg"/>
-<img align="left" alt="Playwright" title="Playwright" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg"/>
-
-<!-- AI / LLM -->
-<img align="left" alt="Claude" title="LLM APIs (Claude)" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/anthropic.svg"/>
-<img align="left" alt="OpenAI" title="LLM APIs (OpenAI)" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/openai.svg"/>
-<img align="left" alt="RAG" title="RAG (Retrieval-Augmented Generation)" width="40px" style="padding-right:10px;" src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png"/>
-
-<br clear="left"/>
-<br/>
-<br/>
+Aberto a oportunidades como **Desenvolvedor Full Stack** ou **AI Engineer**. Fale comigo pelo [LinkedIn](https://linkedin.com/in/allanxavierdev) ou por [email](mailto:xavierfmx2017@gmail.com).
