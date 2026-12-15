@@ -30,9 +30,6 @@ Fundei a [Oryn Tecnologia](https://www.orynai.com.br/), onde desenvolvo software
 | CRM multi-tenant | Kanban, dashboards e triagem de leads por IA | React, TanStack Query, Supabase |
 | Gestão escolar | Alunos, turmas e presenças de uma escola de natação, desde 2025 | FastAPI, Django, Angular, PostgreSQL |
 
-### Open source
-
-- **[AI Knowledge Assistant](https://github.com/allanxavierdev/ai-knowledge-assistant)**: pipeline RAG em FastAPI para perguntas sobre documentos privados.
 
 ## Tecnologias
 
