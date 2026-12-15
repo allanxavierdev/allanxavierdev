@@ -44,4 +44,4 @@ Fundei a [Oryn Tecnologia](https://www.orynai.com.br/), onde desenvolvo software
 
 ## Contato
 
-Aberto a oportunidades como **Desenvolvedor Full Stack** ou **AI Engineer**. Fale comigo pelo [LinkedIn](https://linkedin.com/in/allanxavierdev) ou por [email](mailto:xavierfmx2017@gmail.com).
+Aberto a oportunidades como **Desenvolvedor Full Stack** ou **AI Engineer**. Fale comigo pelo [LinkedIn](https://linkedin.com/in/allanxavieroryn) ou por [email](mailto:xavierfmx2017@gmail.com).
